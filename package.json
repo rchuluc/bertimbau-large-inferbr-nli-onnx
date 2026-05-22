@@ -1,0 +1,9 @@
+{
+  "name": "bertimbau-nli-spike",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1"
+  }
+}

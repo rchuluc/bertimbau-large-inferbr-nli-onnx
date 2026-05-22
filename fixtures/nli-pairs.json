@@ -1,0 +1,62 @@
+[
+  {
+    "premise": "O baile da DZ7 reunia milhares de pessoas nas madrugadas em Paraisópolis.",
+    "hypothesis": "Existia um baile funk grande em Paraisópolis.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "O baile da DZ7 reunia milhares de pessoas nas madrugadas em Paraisópolis.",
+    "hypothesis": "Paraisópolis nunca teve eventos noturnos.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "O baile da DZ7 reunia milhares de pessoas nas madrugadas em Paraisópolis.",
+    "hypothesis": "O preço médio do ingresso era de cinquenta reais.",
+    "expected": "neutral"
+  },
+  {
+    "premise": "A Polícia Militar interditou os bailes funks na zona sul.",
+    "hypothesis": "A PM realizou uma operação nos bailes da zona sul.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "A Polícia Militar interditou os bailes funks na zona sul.",
+    "hypothesis": "A PM autorizou todos os bailes na zona sul.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "A Polícia Militar interditou os bailes funks na zona sul.",
+    "hypothesis": "Doze policiais participaram da operação.",
+    "expected": "neutral"
+  },
+  {
+    "premise": "A CPI dos Pancadões foi instalada em maio de 2025 na Câmara Municipal de São Paulo.",
+    "hypothesis": "Houve uma CPI sobre pancadões em São Paulo.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "A CPI dos Pancadões foi instalada em maio de 2025 na Câmara Municipal de São Paulo.",
+    "hypothesis": "Nenhuma comissão foi criada para investigar pancadões em SP.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "A CPI dos Pancadões foi instalada em maio de 2025 na Câmara Municipal de São Paulo.",
+    "hypothesis": "O presidente da CPI foi indicado pelo prefeito.",
+    "expected": "neutral"
+  },
+  {
+    "premise": "A Lei do Psiu regulamenta o silêncio urbano em estabelecimentos comerciais.",
+    "hypothesis": "Existe lei municipal regulando barulho de comércios em SP.",
+    "expected": "entailment"
+  },
+  {
+    "premise": "A Lei do Psiu regulamenta o silêncio urbano em estabelecimentos comerciais.",
+    "hypothesis": "Não há legislação sobre poluição sonora comercial em SP.",
+    "expected": "contradiction"
+  },
+  {
+    "premise": "A Lei do Psiu regulamenta o silêncio urbano em estabelecimentos comerciais.",
+    "hypothesis": "As multas por descumprimento ultrapassam vinte mil reais.",
+    "expected": "neutral"
+  }
+]

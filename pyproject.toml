@@ -1,0 +1,15 @@
+[project]
+name = "bertimbau-nli-spike"
+version = "0.0.1"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "transformers>=4.44,<5",
+  "torch>=2.2",
+  "huggingface-hub>=0.24",
+  "onnx>=1.16",
+  "onnxruntime>=1.18",
+  "optimum[onnxruntime]>=1.21",
+  "sentencepiece>=0.2",
+  "protobuf>=4.25",
+  "tokenizers>=0.19",
+]
